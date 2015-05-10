@@ -6,3 +6,7 @@ putty
 clover
 desktops
 teraterm
+
+
+
+mkpasswd -l [-d] > /etc/passwd
